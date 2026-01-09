@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "MyBetterSchedule",
+  "version": "1.0.0",
+  "description": "Improves the SFU course scheduler with additional features and a dark mode option.",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "*://myschedule.erp.sfu.ca/*",
+    "*://*.ratemyprofessors.com/*",
+    "*://*.sfu.ca/bin/wcm/*"
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html"
+
+  },
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://myschedule.erp.sfu.ca/*"],
+      "js": ["content/content.js"],
+      "css": ["css/darkmode.css"]
+    }
+  ]
+}
