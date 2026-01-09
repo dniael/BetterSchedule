@@ -1,0 +1,422 @@
+.full_page_content {
+    background-color: #222 !important;
+    color: antiquewhite !important;
+}
+
+.cbox {
+    background-color: #2c2c2c !important;
+    margin-bottom: 10px !important;
+    border-bottom-left-radius: 4px !important;
+    border-top-right-radius: 4px !important;
+}
+
+.cbox-cn {
+    margin-top: 0 !important; 
+    color: black !important;
+    margin-left: 5px !important;
+}
+
+table.cbox-expand-region {
+    border-color: antiquewhite !important;
+}
+
+td#page_criteria {
+    background-color: #222 !important;
+}
+
+select.cbox-dropdown.dropdownSelect.cbox-dropdown-normal {
+    color: antiquewhite !important;
+}
+
+span.mdl-button__ripple-container {
+    color: antiquewhite !important;
+}
+
+button.mdl-button.mdl-js-button.mdl-js-ripple-effect.selectNone {
+    color: antiquewhite !important;
+}
+
+button.mdl-button.mdl-js-button.mdl-js-ripple-effect.selectAll {
+    color: antiquewhite !important;
+}
+
+.header_cell {
+    color: black !important;
+}
+
+.selection_row {
+    background-color: #2c2c2c !important;
+}
+
+a {
+    color: lightgray !important;
+}
+
+span.nonmobile {
+    color: black !important;
+}
+
+button#fortips {
+    color: antiquewhite !important;
+}
+
+select#sort_by {
+    color: antiquewhite !important;
+}
+
+.mdl-switch__track {
+    background-color: #656565 !important;
+}
+
+input#code_number {
+    background-color: #222 !important;
+}
+
+label {
+    background-color: #222 !important;
+}
+
+label {
+    background: #222 !important;
+}
+
+.selection_or {
+    background-color: #353535 !important;
+}
+
+.toggleExtra {
+    background-color: #555555 !important;
+}
+
+.sdl_input label {
+    background-color: inherit !important;
+    color: antiquewhite !important;
+}
+
+input.button_validate_cart.mdl-button.mdl-js-button.mdl-button--raised.white-background {
+    background-color: #2196f3 !important;
+    color: white !important;
+}
+
+button.button_get_schedule.mdl-button.mdl-js-button.mdl-button--raised.mdl-button--accent {
+    background-color: #2196f3 !important;
+    color: white !important;
+}
+
+button.mdl-button.mdl-js-button.disable-no-results.disable-no-crf {
+    background-color: white !important;
+}
+
+tr.header.tall {
+    background-color: #353535 !important;
+}
+
+.header.tall > td {
+    background-color: #353535 !important;
+}
+
+.header > td {background-color: #353535 !important;}
+
+.header.tall td {
+    background-color: #353535 !important;
+}
+
+.timetable tr.header td {
+    background-color: #353535 !important;
+}
+
+.timetable table tr.odd, .timetable table tr.even {
+    background-color: #4f4f4f !important;
+}
+
+.timetable td {
+    border-color: gray !important;
+}
+
+.timetable table tr td {
+    border-right: 1px solid gray !important;
+    border-bottom: 1px solid gray !important;
+}
+
+.timetable tr.even td {
+    border-bottom-color: #9d9d9d !important;
+}
+
+.timetable tr.odd td {
+    border-bottom-color: #c1c1c1 !important;
+}
+
+.timetableMsg {
+    background-color: gray !important;
+    opacity: 0.8 !important;
+    color: white !important;
+}
+
+td.mo {
+    background-color: #353535 !important;
+}
+
+table.cbox-expand-region td[style="width: 10%"] {
+    background-color: #2c2c2c !important;
+}
+
+.cbox-cn {border-top: 0px !important; border-bottom: 0px !important; border-radius: 3px !important;}
+
+.cbox-desc-title {
+    background-image: linear-gradient(45deg, black, transparent) !important;
+}
+
+.bc0 {
+    background-color: #adadad !important;
+}
+
+.bc1 {
+    background-color: #63ae66 !important;
+}
+
+.bc2 {
+    background-color: #d46868 !important;
+}
+
+.bc3 {
+    background-color: #e3cf27 !important;
+}
+
+.bc4 {
+    background-color: #d983e7 !important;
+}
+
+.bc5 {
+    background-color: #60a5dd !important;
+}
+
+.bc6 {
+    background-color: #61b8af !important;
+}
+
+.mdl-button--disabled {
+    background-color: #5b97c7 !important;
+}
+label[for="code_number"] {
+    color: antiquewhite !important;
+}
+
+div#legend_headers {
+    background: #353535 !important;
+}
+
+.td.course_cell_action.be1 {
+    background-color: #515151 !important;
+}
+
+.td.course_cell_option.be1.action_drop {
+    background-color: #515151 !important;
+}
+
+.td.course_cell_result.be1 {
+    background-color: #515151 !important;
+}
+
+.td.course_cell_option.nothing.be1 {
+    background-color: #515151 !important;
+}
+
+.course_box .td .course_cell_option {
+    border-left: 1px solid #797676 !important;
+    border-top: 1px solid #797676 !important;
+}
+
+.course_box .td .course_cell_action {
+    border-left: 1px solid #797676 !important;
+    border-top: 1px solid #797676 !important;
+}
+
+.course_box .td .course_cell_result {
+    border-left: 1px solid #797676 !important;
+    border-top: 1px solid #797676 !important;
+}
+
+
+.td .course_cell_legend .one_col {
+    border-left: none !important;
+    border-top: none !important;
+}
+
+.page_whiteout {
+    background-color: gray !important;
+}
+
+.headerInside {
+    background-color: #141414 !important;
+}
+
+.header_invader.header_invader_position.noprint {
+    background-color: #141414 !important;
+}
+
+.demoHeader.noprint {
+    background-color: #141414 !important;
+    background: none !important;
+}
+
+.custom_header.noprint {
+    background-color: #141414 !important;
+}
+
+.demoLogo {
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+.sfu_vsb_logo {
+    z-index: 1 !important;
+    color: white !important;
+}
+
+.left_fade {
+    background-color: #222 !important;
+}
+
+@media only screen and (max-width: 680px) {
+    .table_container {
+        background-color: #222 !important;
+    }
+}
+
+span.autho_text.header_invader_text_top {
+    color: antiquewhite !important;
+}
+
+a.main_menu_button {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+span.mdl-checkbox__box-outline {
+    border: 2px solid rgb(255 255 255 / 70%) !important;
+}
+
+td.legendSelect.bg_yellow {
+    border-left: 4px solid #ff8500 !important;
+}
+
+.time_block.tb_fstate_yellow {
+    border-left: 4px solid #ff8500 !important;
+}
+
+.cbox-trash-icon-open, .cbox-trash-icon{
+    -webkit-filter: invert(.8) !important; /* safari 6.0 - 9.0 */
+    filter: invert(.8) !important;
+}
+
+.nav-first.results-nav-disabled {
+    filter: invert() !important;
+}
+.nav-last.results-nav-disabled {
+    filter: invert() !important;
+}
+
+.nav-prev.results-nav-disabled {
+    filter: invert() !important;
+}
+
+.nav-next.results-nav-disabled {
+    filter: invert() !important;
+}
+
+span.accessOffOnly {
+    color: lightgray !important;
+}
+
+button.mdl-button.mdl-js-button.msActBoxClose {
+    color: lightgray !important;
+}
+
+canvas#thumbtest_0 {
+    background-color: gray !important;
+}
+
+td.mo {
+    color: antiquewhite !important;
+}
+
+.bubble {
+    color: black !important;
+}
+
+input#code_number {
+    color: antiquewhite !important;
+}
+
+div#suggestion_box {
+    background-color: #222 !important;
+}
+
+#suggestion_container a {
+    background-color: #222 !important;
+    color: antiquewhite !important;
+}
+
+#suggestion_container a span {
+    color: white !important;
+}
+
+span.highlight {
+    background-color: #6b6b6b !important;
+}
+
+.welcome_title {
+    color: antiquewhite !important;
+}
+
+p {
+    color: antiquewhite !important;
+}
+
+.demo-card-wide {
+    background-color: #1c1c1c !important;
+}
+
+a.term-card-title {
+    border-bottom: 1px solid rgb(255 255 255 / 10%)   !important;
+}
+
+.mdl-shadow--2dp {
+    box-shadow: 0 2px 2px 0 rgb(255 255 255 / 14%), 0 3px 1px -2px rgb(255 255 255 / 20%), 0 1px 5px 0 rgb(255 255 255 / 12%) !important;
+}
+
+a.term-card-title:hover {
+    background-color: #222 !important;
+    transition: 0.3s !important;
+}
+
+.main_menu {
+    background-color: #222 !important;
+}
+
+div#under_header_wrapper {
+    background-color: #222 !important;
+}
+
+#page_results {
+    box-shadow: none !important;
+}
+
+#no_cnfs_div {
+    background-image: none !important;
+}
+
+.login_form {
+    background-color: #222 !important;
+}
+
+div#no_results_message_div {
+    background-image: radial-gradient(at 50% 140px, rgb(20 20 20), rgba(255, 255, 255, 0));
+}
+
+button#forfilter {
+    color: antiquewhite;
+}
+
+button.nobuttonstyle.main_menu_button {
+    background-color: #dbdbdb;
+}
